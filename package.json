@@ -6,7 +6,8 @@
     "author": "Jean-Pierre Benoit",
     "license": "ISC",
     "dependencies": {
-	"@tensorflow/tfjs-node": "~1.2.7"
+	"@tensorflow/tfjs-node": "~1.2.7",
+	"papaparse": ">=5.5.3"
     },
     "engines": {
 	"node": ">=8.11.0"
