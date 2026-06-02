@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "commander": "^13.1.0",
+    "pretty-data": "^0.40.0"
+  },
+  "name": "criter2irmis",
+  "version": "1.0.0",
+  "description": "Transform json schema CRITER into xml schema XML IRIX",
+  "main": "criter2irmis.js",
+  "author": "Jean-Pierre Benoit",
+  "license": "MIT"
+}
