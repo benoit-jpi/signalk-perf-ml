@@ -1,12 +1,14 @@
 {
-  "dependencies": {
-    "commander": "^13.1.0",
-    "pretty-data": "^0.40.0"
-  },
-  "name": "criter2irmis",
-  "version": "1.0.0",
-  "description": "Transform json schema CRITER into xml schema XML IRIX",
-  "main": "criter2irmis.js",
-  "author": "Jean-Pierre Benoit",
-  "license": "MIT"
+    "name": "signalk-perf-ml",
+    "version": "1.0.0",
+    "description": "Sort performance sail data using machine learning",
+    "main": "signalk-perf-ml",
+    "author": "Jean-Pierre Benoit",
+    "license": "ISC",
+    "dependencies": {
+	"@tensorflow/tfjs-node": "~1.2.7"
+    },
+    "engines": {
+	"node": ">=8.11.0"
+    }
 }
